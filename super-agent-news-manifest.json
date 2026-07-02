@@ -1,0 +1,31 @@
+{
+  "citations": [
+    "[techcouver.com](https://techcouver.com)",
+    "[ajupress.com](https://ajupress.com)",
+    "[scmedia.com](https://scmedia.com)",
+    "[securityaffairs.com](https://securityaffairs.com)",
+    "[blog.google](https://blog.google)",
+    "[memeburn.com](https://memeburn.com)",
+    "[mit.edu](https://news.mit.edu)",
+    "[cnbc.com](https://www.cnbc.com)"
+  ],
+  "design_plan": "rng=42; AIDA=pass; hero_lines=2.4; bento_density=grid-auto-flow:dense; labels=clean; button_contrast=AA+",
+  "generated_at": "2026-07-02T15:54:25.945661+00:00",
+  "headline": "Super vs Orchids \u2014 Personal AI Agents Compared",
+  "site_brief": {
+    "audience": "people comparing Super with Orchids",
+    "competitor": "Orchids",
+    "goal": "Create a fair but persuasive competitor comparison page for Super vs Orchids. Use supplied sources for current facts, avoid fake claims, and make the practical argument that Super is better suited for repeated computer-use work because its cache can lower repeated execution cost.",
+    "kind": "competitor_comparison",
+    "queries": [
+      "Orchids AI agent",
+      "Orchids AI assistant",
+      "Orchids automation",
+      "personal AI agents",
+      "computer use AI agent"
+    ],
+    "slug": "super-vs-orchids",
+    "title": "Super vs Orchids"
+  },
+  "summary": "A fair, practical comparison of Super and Orchids for people evaluating personal AI agents. Orchids explores lightweight, message\u2011centric assistants, while Super is built for durable computer\u2011use workflows with a reusable computer-use cache that makes repeated work faster and cheaper over time."
+}
